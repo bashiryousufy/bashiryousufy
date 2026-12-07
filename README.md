@@ -7,7 +7,7 @@ Full-stack (web, backend, mobile) · currently at **ALPHA TRADING**, Tokyo 🇯�
 
 ## 🌟 About Me
 
-- 🍜 **F&B:** built POSBoleh from start to finish (Android POS app, QR table ordering, admin dashboard), and it handles **10,000+ transactions a month**.
+- 🍜 **F&B:** built Sunpos formally known us (POSBoleh) from start to finish (Android POS app, QR table ordering, admin dashboard), and it handles **10,000+ transactions a month**.
 - 🏢 **Business operations:** my internal inventory and sales tools cut manual work by **30%**, and my KPI dashboards give managers live numbers.
 - ⚙️ **Performance:** I replaced legacy systems and cut **server load by 50%** and **report generation time by 60%**.
 - 📱 **Mobile:** I've shipped Flutter apps to real users, including one on the Sunmi Store and a CRM rebuild that cut **user complaints by 40%**.
