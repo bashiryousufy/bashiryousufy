@@ -1,61 +1,72 @@
-# Hi there, I'm Mohammad Bashir Habibullah! 👋
+# Hi, I'm Mohammad Bashir Habibullah 👋
 
-I'm a passionate Full Stack Developer with a love for building efficient and scalable solutions. Whether it's a new web app, a complex backend infrastructure, or a mobile application, I enjoy bringing ideas to life through code.
+**I build the software small businesses run on every day: point-of-sale systems, ordering apps, payment dashboards and internal tools.**
+Full-stack (web, backend, mobile) · currently at **ALPHA TRADING**, Tokyo 🇯🇵 · previously Kuala Lumpur 🇲🇾
+
+[Portfolio](https://bashiryousufy.com) · [LinkedIn](https://www.linkedin.com/in/mohammad-bashir-dev/) · [Book a call](https://cal.com/bashiryousufy/) · [Email](mailto:bashiryousufy@gmail.com)
 
 ## 🌟 About Me
-- 💻 Full Stack Developer with experience in building comprehensive solutions for F&B, SaaS, and e-commerce.
-- 🌱 Lifelong learner always exploring new technologies and improving my skills.
-- 🤝 Love collaborating and problem-solving with teams to create innovative and efficient solutions.
-- 🛠 Constantly building and maintaining live applications to streamline business operations.
+
+- 🍜 **F&B:** built POSBoleh from start to finish (Android POS app, QR table ordering, admin dashboard), and it handles **10,000+ transactions a month**.
+- 🏢 **Business operations:** my internal inventory and sales tools cut manual work by **30%**, and my KPI dashboards give managers live numbers.
+- ⚙️ **Performance:** I replaced legacy systems and cut **server load by 50%** and **report generation time by 60%**.
+- 📱 **Mobile:** I've shipped Flutter apps to real users, including one on the Sunmi Store and a CRM rebuild that cut **user complaints by 40%**.
+- 🤝 **How I work:** I take a product from idea to production and keep it running after launch.
 
 ---
 
-## 🚀 Tech Stack
-### Programming Languages:
-- Dart, JavaScript, TypeScript, Java, Kotlin, PHP, HTML5, CSS3
+## 📈 Impact
 
-### Frameworks & Libraries:
-- NodejS, Flutter, React, AdonisJS, Laravel, Express.js, Bootstrap, jQuery, React Router, React Hook Form, Chart.js, Prisma, React Query, AntDesign
+| | Result | How |
+|---|---|---|
+| ⚡ | **−30% manual work** across inventory & sales ops | Built internal tools at ALPHA TRADING (React, Node.js, AWS) |
+| 💳 | **10,000+ transactions / month** | AdonisJS + MySQL + AWS backend powering the POSBoleh point-of-sale platform |
+| 🚀 | **−60% report generation time** | Rewrote reporting as an AWS microservice at Dex Labs |
+| 🖥️ | **−50% server load** | Replaced a WordPress stack with a MERN role-based admin dashboard |
+| 📱 | **−40% user complaints**, 99.9% uptime target | Rebuilt a Flutter CRM app on BLoC with performance monitoring |
 
-### Databases:
-- MySQL, Postgres, SQLite, MongoDb
+## 🛠️ Things I've shipped
 
-### Cloud & Deployment:
-- AWS, Azure, Google Cloud, Firebase, Vercel, Render, Apache, Nginx
+- **POSBoleh** — end-to-end POS for F&B merchants: a Flutter app published on the **Sunmi Store** for Android terminals, 24/7 QR table ordering, and an admin dashboard.
+- **WhatsApp Business integration** — onboarding, OTP login, rewards and customer engagement running over WhatsApp.
+- **KPI dashboard** — React dashboard that gives managers at ALPHA TRADING live sales & inventory numbers so they can decide faster.
+- **QR attendance system** — employees check in by scanning a QR code; no more paper timesheets.
+- **Payment terminal tracker** — monitors payment terminals across multiple locations from one dashboard.
 
-### Tools & Platforms:
-- Git, GitHub, GitLab, Bitbucket, NPM, Vite, Adobe Lightroom, Adobe XD, Figma, Canva
+## 🎯 What I'm building now
+
+- 🛒 **Multi-tenant e-commerce platform:** each merchant manages their own products, locations and customers on shared infrastructure. A points-based voucher system turns membership points into discounts.
+- 🔐 **RBAC for SaaS dashboards (AdonisJS):** admins define their own roles and fine-grained permissions, so each new customer can be set up without code changes.
+- 💳 **Subscription billing engine (AdonisJS):** multiple plans, automatic recurring charges that need no user action, and alerts when a payment fails so revenue isn't lost.
+
+## 🧰 Stack
+
+| | |
+|---|---|
+| **Frontend** | React · Next.js · TypeScript · React Router · React Query · React Hook Form · Ant Design · Tailwind · Bootstrap · Chart.js · jQuery |
+| **Mobile** | Flutter · Dart · BLoC · Android (Sunmi POS terminals) |
+| **Backend** | Node.js · AdonisJS · Express.js · Laravel · Prisma · REST APIs |
+| **Data** | MySQL · MongoDB · Redis · Firebase |
+| **Infra** | AWS (S3 and more) · Nginx · Vercel · GitHub Actions |
+| **Tooling** | Git · GitHub · GitLab · Bitbucket · npm · Yarn · Vite · Postman · Swagger |
+| **Design** | Figma · Adobe XD · Canva · Adobe Lightroom |
+
+## 🏆 Community
+
+- **Organizer**, HackerX Kuala Lumpur
+- **Top 10 team**, HILTI Hackathon
+- **Award winner**, UI/UX Design Hackathon (project: *Unicorn*)
+
+## 📊 GitHub Stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bashiryousufy&theme=dark&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bashiryousufy&theme=dark&layout=compact" alt="Top languages" />
+</p>
+<img src="https://streak-stats.demolab.com/?user=bashiryousufy&theme=dark" alt="GitHub streak" />
 
 ---
 
-## 🏆 GitHub Stats:
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bashiryousufy&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=bashiryousufy&theme=dark&hide_border=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bashiryousufy&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**Open to full-stack and mobile roles, plus freelance builds.** [Book a call](https://cal.com/bashiryousufy/) · [LinkedIn](https://linkedin.com/in/mohammad-bashir-dev) · [X](https://x.com/bashiryousufy11)
 
----
-
-## 🎯 What I'm Working On
-
-- 🛒 **Multi-Tenant E-commerce System** – Architecting a scalable, multi-tenant system where merchants can manage products, locations, and customers independently. I'm integrating a **voucher system** that rewards customers with discounts and special offers based on their membership points.
-
-- 🔐 **Role-Based Access Control** – Building a customizable dashboard for SaaS businesses with granular permission control. The system allows admins to assign roles and manage user permissions seamlessly, all powered by **AdonisJS**.
-
-- 💳 **Subscription-Based Services** – Developing a recurring payment system using **AdonisJS**. It handles silent billing, notifications for failed transactions, and offers users various subscription plans to choose from.
-
----
-
-
-
-
-## 💡 Fun Fact
-I'm always down for a good coding challenge and love diving into complex problems. Whether it's building efficient algorithms or structuring scalable backends, I’m all about turning obstacles into opportunities.
-
----
-
-## ☕ Support Me
-If you like what I do or want to help me continue building awesome projects, feel free to [Buy Me a Coffee](https://buymeacoffee.com/bashiryousufy).
-
----
-
-Thanks for stopping by! Feel free to reach out or connect with me on [LinkedIn](https://linkedin.com/in/mohammad-bashir-dev) or follow me on [X](https://x.com/bashiryousufy11).
+If my work helped you, you can [buy me a coffee ☕](https://buymeacoffee.com/bashiryousufy).
